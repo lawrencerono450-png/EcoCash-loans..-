@@ -1,0 +1,13 @@
+{
+  "name": "ecocash-loan-zimbabwe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EcoCash Loan Zimbabwe - static frontend with serverless Telegram relay",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
